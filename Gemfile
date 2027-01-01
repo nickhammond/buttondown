@@ -18,4 +18,4 @@ gem "rubocop", "~> 1.92"
 gem "simplecov", "~> 1.3", require: false
 gem "simplecov-lcov", "~> 0.8", require: false
 gem "undercover", "~> 0.9", require: false
-gem "webmock", "~> 3.23"
+gem "webmock", "~> 6.0"
